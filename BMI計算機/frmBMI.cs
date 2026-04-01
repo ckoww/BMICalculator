@@ -82,7 +82,7 @@ namespace BMI計算機
                 else if (bmi < 35)
                 {
                     resultIndex = 4;
-                }
+                }   
                 else
                 {
                     resultIndex = 5;
